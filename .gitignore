@@ -1,0 +1,7 @@
+# Ignore .gitignore directory
+
+.gitignore/
+
+**./gitignore/
+
+archive/
